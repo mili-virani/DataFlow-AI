@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+
+# AWS credentials
+.aws/
+
+# Build artifacts
+package/
+*.zip
+
+# Local test files
+response.json
+quality-response.json
+quality-test-event.json
+quality-report.json
+extractor-response.json
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+
+# Logs
+*.log

@@ -1,0 +1,28 @@
+{
+    "Version": "2012-10-17",
+    "Statement": [
+      {
+        "Sid": "ReadProcessedCsv",
+        "Effect": "Allow",
+        "Action": "s3:GetObject",
+        "Resource": "arn:aws:s3:::dataflow-ai-bucket/processed/*"
+      },
+      {
+        "Sid": "WriteQualityReports",
+        "Effect": "Allow",
+        "Action": "s3:PutObject",
+        "Resource": "arn:aws:s3:::dataflow-ai-bucket/reports/*"
+      },
+      {
+        "Sid": "PublishQualityMetrics",
+        "Effect": "Allow",
+        "Action": "cloudwatch:PutMetricData",
+        "Resource": "*",
+        "Condition": {
+          "StringEquals": {
+            "cloudwatch:namespace": "DataFlowAI"
+          }
+        }
+      }
+    ]
+  }

@@ -1,0 +1,14 @@
+{
+  "Records": [
+    {
+      "s3": {
+        "bucket": {
+          "name": "dataflow-ai-bucket"
+        },
+        "object": {
+          "key": "raw/dataset_2026-07-21.csv"
+        }
+      }
+    }
+  ]
+}
